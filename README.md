@@ -60,12 +60,12 @@ The dataset was generated with scripts built to my specification (payers, denial
 | denial_codes | 34 | Denial codes, descriptions, ownership and preventability |
 | dim_date | 1,127 | Date table |
 
-The data was checked for row counts, matching keys, date order, payment totals, and consistency across diagnosis and procedure fields. See `sql/data_quality/` and `docs/code_validation_report.md`.
+The data was checked for row counts, matching keys, date order, payment totals, and consistency across diagnosis and procedure fields.
 
 ## How to Reproduce
 
 1. Run `sql/schema/01_create_tables.sql` to create the empty tables.
-2. Unzip `data/healthcare_rcm_dataset_v2.zip`. In `sql/schema/02_load_data.sql`, replace `C:/RCM/` with the folder that holds the CSV files, then run it. (MySQL `local_infile` must be enabled.)
+2. Open `data/healthcare_rcm_dataset`. In `sql/schema/02_load_data.sql`, replace `C:/RCM/` with the folder that holds the CSV files, then run it. (MySQL `local_infile` must be enabled.)
 3. Run `sql/03_code_validation_checks.sql`. Every check should return 0, and the row counts should match the table above.
 4. Run `sql/04_kpi_views.sql` to create the KPI views.
 5. Run the queries in `sql/05_analysis_queries.sql/` and `sql/adhoc/`.
