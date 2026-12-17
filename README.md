@@ -18,7 +18,7 @@ I used MySQL to analyze claims, denials, payments and AR aging, and built a 5-pa
 4. How much open AR is old, and which denials are about to miss their appeal deadline?
 5. Which appeals are most likely to succeed, and where are payers paying below contract rates?
 
-A PDF export of the full dashboard is available in the [`powerbi/`](powerbi/) folder, so you can view it without opening Power BI.
+A PDF export of the full dashboard is available in the [`Power BI/`](Power BI/) folder, so you can view it without opening Power BI.
 
 ## Executive Summary
 
