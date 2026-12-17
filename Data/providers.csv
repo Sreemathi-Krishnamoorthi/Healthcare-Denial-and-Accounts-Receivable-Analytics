@@ -1,0 +1,169 @@
+provider_id,hospital_id,facility,specialty,provider_type
+PRV0001,H101,MGH,Cardiology,Attending Physician
+PRV0002,H101,MGH,Cardiology,Attending Physician
+PRV0003,H101,MGH,Cardiology,Attending Physician
+PRV0004,H101,MGH,Cardiology,Attending Physician
+PRV0005,H101,MGH,Cardiology,Attending Physician
+PRV0006,H101,MGH,Critical Care,Attending Physician
+PRV0007,H101,MGH,Critical Care,Attending Physician
+PRV0008,H101,MGH,Critical Care,Attending Physician
+PRV0009,H101,MGH,Endocrinology,Attending Physician
+PRV0010,H101,MGH,Endocrinology,Attending Physician
+PRV0011,H101,MGH,Gastroenterology,Attending Physician
+PRV0012,H101,MGH,Gastroenterology,Attending Physician
+PRV0013,H101,MGH,General Surgery,Attending Physician
+PRV0014,H101,MGH,General Surgery,Attending Physician
+PRV0015,H101,MGH,Hematology,Attending Physician
+PRV0016,H101,MGH,Hematology,Attending Physician
+PRV0017,H101,MGH,Infectious Disease,Attending Physician
+PRV0018,H101,MGH,Infectious Disease,Attending Physician
+PRV0019,H101,MGH,Internal Medicine,Attending Physician
+PRV0020,H101,MGH,Internal Medicine,Attending Physician
+PRV0021,H101,MGH,Internal Medicine,Attending Physician
+PRV0022,H101,MGH,Neonatology,Attending Physician
+PRV0023,H101,MGH,Neonatology,Attending Physician
+PRV0024,H101,MGH,Nephrology,Attending Physician
+PRV0025,H101,MGH,Nephrology,Attending Physician
+PRV0026,H101,MGH,Neurology,Attending Physician
+PRV0027,H101,MGH,Neurology,Attending Physician
+PRV0028,H101,MGH,Obstetrics,Attending Physician
+PRV0029,H101,MGH,Obstetrics,Attending Physician
+PRV0030,H101,MGH,Oncology,Attending Physician
+PRV0031,H101,MGH,Oncology,Attending Physician
+PRV0032,H101,MGH,Orthopedics,Attending Physician
+PRV0033,H101,MGH,Orthopedics,Attending Physician
+PRV0034,H101,MGH,Pediatrics,Attending Physician
+PRV0035,H101,MGH,Pediatrics,Attending Physician
+PRV0036,H101,MGH,Pulmonology,Attending Physician
+PRV0037,H101,MGH,Pulmonology,Attending Physician
+PRV0038,H101,MGH,Pulmonology,Attending Physician
+PRV0039,H101,MGH,Pulmonology,Attending Physician
+PRV0040,H101,MGH,Pulmonology,Attending Physician
+PRV0041,H102,BWH,Cardiology,Attending Physician
+PRV0042,H102,BWH,Cardiology,Attending Physician
+PRV0043,H102,BWH,Cardiology,Attending Physician
+PRV0044,H102,BWH,Cardiology,Attending Physician
+PRV0045,H102,BWH,Cardiology,Attending Physician
+PRV0046,H102,BWH,Critical Care,Attending Physician
+PRV0047,H102,BWH,Critical Care,Attending Physician
+PRV0048,H102,BWH,Endocrinology,Attending Physician
+PRV0049,H102,BWH,Endocrinology,Attending Physician
+PRV0050,H102,BWH,Gastroenterology,Attending Physician
+PRV0051,H102,BWH,Gastroenterology,Attending Physician
+PRV0052,H102,BWH,General Surgery,Attending Physician
+PRV0053,H102,BWH,General Surgery,Attending Physician
+PRV0054,H102,BWH,Hematology,Attending Physician
+PRV0055,H102,BWH,Hematology,Attending Physician
+PRV0056,H102,BWH,Infectious Disease,Attending Physician
+PRV0057,H102,BWH,Infectious Disease,Attending Physician
+PRV0058,H102,BWH,Internal Medicine,Attending Physician
+PRV0059,H102,BWH,Internal Medicine,Attending Physician
+PRV0060,H102,BWH,Neonatology,Attending Physician
+PRV0061,H102,BWH,Neonatology,Attending Physician
+PRV0062,H102,BWH,Nephrology,Attending Physician
+PRV0063,H102,BWH,Nephrology,Attending Physician
+PRV0064,H102,BWH,Neurology,Attending Physician
+PRV0065,H102,BWH,Neurology,Attending Physician
+PRV0066,H102,BWH,Obstetrics,Attending Physician
+PRV0067,H102,BWH,Obstetrics,Attending Physician
+PRV0068,H102,BWH,Oncology,Attending Physician
+PRV0069,H102,BWH,Oncology,Attending Physician
+PRV0070,H102,BWH,Orthopedics,Attending Physician
+PRV0071,H102,BWH,Orthopedics,Attending Physician
+PRV0072,H102,BWH,Pediatrics,Attending Physician
+PRV0073,H102,BWH,Pediatrics,Attending Physician
+PRV0074,H102,BWH,Pulmonology,Attending Physician
+PRV0075,H102,BWH,Pulmonology,Attending Physician
+PRV0076,H102,BWH,Pulmonology,Attending Physician
+PRV0077,H102,BWH,Pulmonology,Attending Physician
+PRV0078,H103,NWH,Cardiology,Attending Physician
+PRV0079,H103,NWH,Cardiology,Attending Physician
+PRV0080,H103,NWH,Cardiology,Attending Physician
+PRV0081,H103,NWH,Critical Care,Attending Physician
+PRV0082,H103,NWH,Critical Care,Attending Physician
+PRV0083,H103,NWH,Endocrinology,Attending Physician
+PRV0084,H103,NWH,Endocrinology,Attending Physician
+PRV0085,H103,NWH,Gastroenterology,Attending Physician
+PRV0086,H103,NWH,Gastroenterology,Attending Physician
+PRV0087,H103,NWH,General Surgery,Attending Physician
+PRV0088,H103,NWH,General Surgery,Attending Physician
+PRV0089,H103,NWH,Hematology,Attending Physician
+PRV0090,H103,NWH,Hematology,Attending Physician
+PRV0091,H103,NWH,Infectious Disease,Attending Physician
+PRV0092,H103,NWH,Infectious Disease,Attending Physician
+PRV0093,H103,NWH,Internal Medicine,Attending Physician
+PRV0094,H103,NWH,Internal Medicine,Attending Physician
+PRV0095,H103,NWH,Neonatology,Attending Physician
+PRV0096,H103,NWH,Neonatology,Attending Physician
+PRV0097,H103,NWH,Nephrology,Attending Physician
+PRV0098,H103,NWH,Nephrology,Attending Physician
+PRV0099,H103,NWH,Neurology,Attending Physician
+PRV0100,H103,NWH,Neurology,Attending Physician
+PRV0101,H103,NWH,Obstetrics,Attending Physician
+PRV0102,H103,NWH,Obstetrics,Attending Physician
+PRV0103,H103,NWH,Oncology,Attending Physician
+PRV0104,H103,NWH,Oncology,Attending Physician
+PRV0105,H103,NWH,Orthopedics,Attending Physician
+PRV0106,H103,NWH,Orthopedics,Attending Physician
+PRV0107,H103,NWH,Pediatrics,Attending Physician
+PRV0108,H103,NWH,Pediatrics,Attending Physician
+PRV0109,H103,NWH,Pulmonology,Attending Physician
+PRV0110,H103,NWH,Pulmonology,Attending Physician
+PRV0111,H103,NWH,Pulmonology,Attending Physician
+PRV0112,H104,SRH,Rehabilitation,Attending Physician
+PRV0113,H104,SRH,Rehabilitation,Attending Physician
+PRV0114,H104,SRH,Rehabilitation,Attending Physician
+PRV0115,H104,SRH,Rehabilitation,Attending Physician
+PRV0116,H104,SRH,Rehabilitation,Attending Physician
+PRV0117,H104,SRH,Rehabilitation,Attending Physician
+PRV0118,H104,SRH,Rehabilitation,Attending Physician
+PRV0119,H104,SRH,Rehabilitation,Attending Physician
+PRV0120,H104,SRH,Rehabilitation,Attending Physician
+PRV0121,H104,SRH,Rehabilitation,Attending Physician
+PRV0122,H104,SRH,Rehabilitation,Attending Physician
+PRV0123,H104,SRH,Rehabilitation,Attending Physician
+PRV0124,H104,SRH,Rehabilitation,Attending Physician
+PRV0125,H104,SRH,Rehabilitation,Attending Physician
+PRV0126,H105,NCH,Cardiology,Attending Physician
+PRV0127,H105,NCH,Cardiology,Attending Physician
+PRV0128,H105,NCH,Critical Care,Attending Physician
+PRV0129,H105,NCH,Critical Care,Attending Physician
+PRV0130,H105,NCH,Endocrinology,Attending Physician
+PRV0131,H105,NCH,Endocrinology,Attending Physician
+PRV0132,H105,NCH,Gastroenterology,Attending Physician
+PRV0133,H105,NCH,Gastroenterology,Attending Physician
+PRV0134,H105,NCH,General Surgery,Attending Physician
+PRV0135,H105,NCH,General Surgery,Attending Physician
+PRV0136,H105,NCH,Hematology,Attending Physician
+PRV0137,H105,NCH,Hematology,Attending Physician
+PRV0138,H105,NCH,Infectious Disease,Attending Physician
+PRV0139,H105,NCH,Infectious Disease,Attending Physician
+PRV0140,H105,NCH,Internal Medicine,Attending Physician
+PRV0141,H105,NCH,Internal Medicine,Attending Physician
+PRV0142,H105,NCH,Nephrology,Attending Physician
+PRV0143,H105,NCH,Nephrology,Attending Physician
+PRV0144,H105,NCH,Neurology,Attending Physician
+PRV0145,H105,NCH,Neurology,Attending Physician
+PRV0146,H105,NCH,Oncology,Attending Physician
+PRV0147,H105,NCH,Oncology,Attending Physician
+PRV0148,H105,NCH,Orthopedics,Attending Physician
+PRV0149,H105,NCH,Orthopedics,Attending Physician
+PRV0150,H105,NCH,Pediatrics,Attending Physician
+PRV0151,H105,NCH,Pediatrics,Attending Physician
+PRV0152,H105,NCH,Pulmonology,Attending Physician
+PRV0153,H105,NCH,Pulmonology,Attending Physician
+PRV0154,H106,MCL,Psychiatry,Attending Physician
+PRV0155,H106,MCL,Psychiatry,Attending Physician
+PRV0156,H106,MCL,Psychiatry,Attending Physician
+PRV0157,H106,MCL,Psychiatry,Attending Physician
+PRV0158,H106,MCL,Psychiatry,Attending Physician
+PRV0159,H106,MCL,Psychiatry,Attending Physician
+PRV0160,H106,MCL,Psychiatry,Attending Physician
+PRV0161,H107,MEE,ENT,Attending Physician
+PRV0162,H107,MEE,ENT,Attending Physician
+PRV0163,H107,MEE,ENT,Attending Physician
+PRV0164,H107,MEE,ENT,Attending Physician
+PRV0165,H107,MEE,Ophthalmology,Attending Physician
+PRV0166,H107,MEE,Ophthalmology,Attending Physician
+PRV0167,H107,MEE,Ophthalmology,Attending Physician
+PRV0168,H107,MEE,Ophthalmology,Attending Physician

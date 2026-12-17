@@ -1,0 +1,15 @@
+kpi,definition,formula,source_tables,typical_target_(verify_for_employer),view_in_03_kpi_views.sql
+Denial Rate (First-Pass),% of adjudicated claims denied at first pass,denied claims / adjudicated claims,claims,under 5-10%,vw_denial_rate_by_payer
+First-Pass Resolution Rate,% of claims with no denial on first submission,100 - denial rate,claims,above 90-95%,vw_monthly_first_pass
+Clean Claim Rate,% of claims paid with no denial or adjustment,paid claims with no denial / adjudicated claims,claims,above 95%,vw_monthly_first_pass
+Net Collection Rate,Cash collected vs amount we were allowed to collect,(payer paid + patient collected) / allowed amount,claims,above 95%,vw_net_collection_rate
+Days in AR,How many days of billing are sitting unpaid,open payer AR / average daily billing (last 90 days),claims,30-40 days,vw_days_in_ar
+AR Over 90 Days %,Share of open AR older than 90 days,AR in 91-120 and 120+ buckets / total open AR,claims,under 20-25%,vw_ar_aging
+Appeal Overturn Rate,% of closed denials recovered,overturned / (overturned + written off),denials,higher is better,vw_overturn_rate_by_code
+Write-Off Rate,Dollars lost to write-off,write-off amount / allowed amount,claims,as low as possible,vw_denials_by_owner
+Preventable Denial %,Share of denials that front/mid-cycle fixes could stop,denials with preventable flag Yes / all denials,denials + denial_codes,reduce over time,vw_denials_by_owner
+WQ Aging (avg WQ days),How long items sit in work queues,average wq_days on open items,denials,under 30 days,vw_wq_backlog
+Underpayment Dollars,Contract rate minus allowed amount,expected reimbursement - allowed amount,claims,as low as possible,vw_underpayments
+Missed Appeal Deadline $,Open denial dollars past appeal window,outstanding on denials with status Missed,denials + claims,zero,vw_missed_appeal_deadlines
+Days to First Payment,Speed of payer payment,first payment date - submission date,claims,payer contract terms,vw_days_to_pay
+30-Day Readmission Rate,Patients readmitted within 30 days,readmit flag Y / non-newborn encounters,encounters,lower is better,(write your own query)

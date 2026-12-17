@@ -1,0 +1,18 @@
+payer_id,payer_name,insurance_type,payer_type,timely_filing_days,appeal_window_days
+P01,Medicare,Medicare,Government,365,120
+P02,Medicaid,Medicaid,Government,365,90
+P03,BCBS,Commercial,Commercial,180,180
+P04,Harvard Pilgrim,Commercial,Commercial,180,180
+P05,MGBHP,Commercial,Commercial,90,180
+P06,UHC,Commercial,Commercial,90,180
+P07,Aetna,Commercial,Commercial,120,180
+P08,Cigna,Commercial,Commercial,90,180
+P09,Humana,Commercial,Commercial,180,60
+P10,Health Plan,Commercial,Commercial,90,180
+P11,Anthem,Commercial,Commercial,180,180
+P12,Tricare,Tricare,Government,365,90
+P13,Workers Compensation,Workers Compensation,Liability,180,90
+P14,Motor Vehicle,Motor Vehicle,Liability,90,90
+P15,Molina,Medicaid,Government,180,120
+P16,Oscar,Commercial,Commercial,90,180
+P17,Fallon Health,Commercial,Commercial,90,180

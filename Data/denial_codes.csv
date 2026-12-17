@@ -1,0 +1,35 @@
+denial_code,group_code,carc_code,description,category,default_wq_name,denial_type,rcm_stage,root_cause_owner,preventable_flag,appealable_flag
+CO-97,CO,97,Benefit included in payment for another service already adjudicated,Bundling / Included in Another Service,Coding Review WQ,Denial,Mid-Cycle,Coding / Bundling,Yes,Yes
+CO-96,CO,96,Non-covered charge(s),Non-Covered Service,Coverage Review WQ,Denial,Back-End,Payer Coverage Policy,Partially,Yes
+CO-197,CO,197,Precertification/authorization/notification absent,Authorization,Auth WQ,Denial,Front-End,Authorization / Pre-cert,Yes,Yes
+CO-16,CO,16,Claim lacks information or has billing error,Billing Error / Missing Info,Billing Edits WQ,Denial,Mid-Cycle,Billing,Yes,Yes
+CO-22,CO,22,Care may be covered by another payer per COB,COB / Liability,COB-Liability WQ,Denial,Front-End,Patient Access / COB,Yes,Yes
+CO-18,CO,18,Exact duplicate claim/service,Duplicate Claim,Duplicate Review WQ,Denial,Mid-Cycle,Billing,Yes,No
+CO-50,CO,50,Not deemed a medical necessity by the payer,Medical Necessity / Coverage,Clinical Review WQ,Denial,Back-End,Clinical / Utilization Review,Partially,Yes
+CO-167,CO,167,Diagnosis is not covered,Medical Necessity / Coverage,Clinical Review WQ,Denial,Back-End,Clinical Documentation / Coding,Partially,Yes
+CO-55,CO,55,Procedure/treatment deemed experimental/investigational,Medical Necessity / Coverage,Clinical Review WQ,Denial,Back-End,Clinical / Utilization Review,Partially,Yes
+CO-26,CO,26,Expenses incurred prior to coverage,Eligibility,Eligibility WQ,Denial,Front-End,Patient Access / Registration,Yes,Yes
+CO-20,CO,20,Injury/illness is covered by the liability carrier,COB / Liability,COB-Liability WQ,Denial,Front-End,Patient Access / COB,Yes,Yes
+CO-4,CO,4,Procedure code inconsistent with modifier or modifier missing,Coding / Modifier,Coding Review WQ,Denial,Mid-Cycle,Coding,Yes,Yes
+CO-5,CO,5,Procedure code/bill type inconsistent with place of service,Coding / Modifier,Coding Review WQ,Denial,Mid-Cycle,Coding,Yes,Yes
+CO-6,CO,6,Procedure/revenue code inconsistent with patient age,Coding / Modifier,Coding Review WQ,Denial,Mid-Cycle,Coding,Yes,Yes
+CO-27,CO,27,Expenses incurred after coverage terminated,Eligibility,Eligibility WQ,Denial,Front-End,Patient Access / Registration,Yes,Yes
+CO-31,CO,31,Patient cannot be identified as our insured,Eligibility,Eligibility WQ,Denial,Front-End,Patient Access / Registration,Yes,Yes
+CO-21,CO,21,Injury/illness is the liability of the no-fault carrier,COB / Liability,COB-Liability WQ,Denial,Front-End,Patient Access / COB,Yes,Yes
+CO-49,CO,49,Non-covered routine exam/screening done with a routine exam,Non-Covered Service,Coverage Review WQ,Denial,Mid-Cycle,Coding / Registration,Partially,Yes
+CO-56,CO,56,Treatment not deemed proven to be effective,Medical Necessity / Coverage,Clinical Review WQ,Denial,Back-End,Clinical / Utilization Review,Partially,Yes
+CO-131,CO,131,Claim specific negotiated discount,Contractual / Underpayment,Contract-Underpayment WQ,Denial,Back-End,Contracting,No,Yes
+CO-146,CO,146,Diagnosis invalid for the date of service,Coding / Modifier,Coding Review WQ,Denial,Mid-Cycle,Coding,Yes,Yes
+CO-147,CO,147,Provider contracted rate expired or not on file,Contract / Credentialing,Contract-Underpayment WQ,Denial,Back-End,Contracting,Partially,Yes
+CO-185,CO,185,Rendering provider not eligible to perform the service,Contract / Credentialing,Credentialing WQ,Denial,Mid-Cycle,Provider Enrollment / Credentialing,Yes,Yes
+CO-193,CO,193,Original payment decision maintained after review,Appeal Upheld,Appeals WQ,Denial,Back-End,Payer,No,Yes
+CO-250,CO,250,Attachment/documentation received was incomplete or deficient,Documentation Request,Medical Records WQ,Denial,Mid-Cycle,Clinical Documentation / HIM,Yes,Yes
+CO-252,CO,252,Attachment/documentation required to adjudicate the claim,Documentation Request,Medical Records WQ,Denial,Mid-Cycle,Clinical Documentation / HIM,Yes,Yes
+CO-256,CO,256,Service not payable per managed care contract,Contract / Credentialing,Contract-Underpayment WQ,Denial,Back-End,Contracting,Partially,Yes
+CO-272,CO,272,Coverage/program guidelines were not met,Coverage Guidelines,Coverage Review WQ,Denial,Back-End,Payer Coverage Policy,Partially,Yes
+CO-273,CO,273,Coverage/program guidelines were exceeded,Coverage Guidelines,Coverage Review WQ,Denial,Back-End,Payer Coverage Policy,Partially,Yes
+CO-288,CO,288,Referral absent,Authorization,Auth WQ,Denial,Front-End,Authorization / Referral,Yes,Yes
+PR-1,PR,1,Deductible amount,Patient Responsibility,Patient Resp WQ,Adjustment,Back-End,Patient,N/A,No
+PR-2,PR,2,Coinsurance amount,Patient Responsibility,Patient Resp WQ,Adjustment,Back-End,Patient,N/A,No
+PR-3,PR,3,Co-payment amount,Patient Responsibility,Patient Resp WQ,Adjustment,Back-End,Patient,N/A,No
+CO-45,CO,45,Charge exceeds fee schedule / contracted rate,Contractual / Underpayment,Contract-Underpayment WQ,Adjustment,Back-End,Contracting,N/A,No

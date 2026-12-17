@@ -1,0 +1,8 @@
+hospital_id,facility,facility_name,city,state,facility_type
+H101,MGH,Massachusetts General Hospital,Boston,MA,Academic Medical Center
+H102,BWH,Brigham and Women's Hospital,Boston,MA,Academic Medical Center
+H103,NWH,Newton-Wellesley Hospital,Newton,MA,Community Hospital
+H104,SRH,Spaulding Rehabilitation Hospital,Boston,MA,Rehabilitation Hospital
+H105,NCH,Nantucket Cottage Hospital,Nantucket,MA,Critical Access Hospital
+H106,MCL,McLean Hospital,Belmont,MA,Psychiatric Hospital
+H107,MEE,Mass Eye and Ear,Boston,MA,Specialty Hospital
